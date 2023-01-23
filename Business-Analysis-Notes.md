@@ -56,6 +56,10 @@
 > - Draft a scope statement and review it with key business and technology stakeholders. Ensure everyone is on board via sign off or buy in. 
 > - Confirm the business case,
 - Step 4 - Formulate Your Business Analysis Plan
+> - Choose the most appropriate types of business analysis deliverables, given scope, methodology, and key aspects of the project. 
+> - Define the specific list of business analysis deliverables that completely cover the scope. 
+> - Identify stakeholders who will be part of the creation and validation of each deliverable.
+> - Identify timelines for completing the business analysis deliverables. 
 
 
 - https://www.bridging-the-gap.com/business-analysis-process/
