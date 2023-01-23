@@ -100,7 +100,26 @@
 ## "Software Requirements" Weigers book Ch. 5 Establishing the business requirements
 
 # My Business Analysis
+##  Preparing to create the BRS:
+- In order to create a Business Requirements Specification it is important to have a thorough understanding of what a BRS is. This took hours of research, note-taking, and practice implementation to craft this ever so important skill in the software testing and software development world. 
+- The BRS is the lifeline of any software project and is the foundation of a successful project. The BRS includes the following sections and components:
+> > - Project overview (vision, objectives, and context)
+> > - Success factors
+> > - Project scope 
+> > - Stakeholder identification
+> > - Business requirements
+> > - Scope of the solution
+> > - Project constraints (such as schedule and budget)
+> > - Quality control measures
 
+## Literacy Skills 
+> > - In the world where information is readily available at our finger tips, having exceptional information literacy skills is vital in the success of any Business Requirements Specification and software development projects. 
+
+> > - "Information literacy is the set of integrated abilities encompassing the reflective discovery of information, the understanding of how information is produced and valued, and the use of information in creating new knowledge and participating ethically in communities of learning." (ALA, 2016)
+
+> > - 
+
+ 
 
 
 
