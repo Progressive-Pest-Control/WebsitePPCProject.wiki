@@ -11,3 +11,22 @@
 - The second step is the enterprise strategic goals and stakeholder needs, expectations, and requirements. 
 - This represents the problem from a business standpoint. It takes into account the views of users, acquirers, and customers.
 - Mission Analysis is part of the larger set of concept definition activities. 
+- The space in which the problem and needs of the business are closely examined. 
+- The MA focuses on the identification of the primary purpose of the solution.
+- The MA is often performed iteratively with the stakeholder needs and requirements to better understand problem/solution. 
+- MA is used to define needed operational actions, not hardware/software functions. 
+- MA may include mathematical analysis, modeling, simulation, visualization, or other tools intended to characterize the mission and achieve requirements/needs. 
+- ConOps: The ConOps, at the organization level, addresses the leadership's intended way of operating the organization. It may refer to the use of one or more systems (as black boxes) to forward the organization's goals and objectives. The ConOps document describes the organization's assumptions or intent in regard to an overall operation or series of operations within the business in regards to the system to be developed, existing systems, and possible future systems. This document is frequently embodied in long-range strategic plans and annual operational plans. The ConOps document serves as a basis for the organization to direct the overall characteristics of future business and systems. (ISO/IEC 2011)
+- OpsCon: A system OpsCon document describes what the system will do (not how it will do it) and why (rationale). An OpsCon is a user-oriented document that describes system characteristics of the to-be-delivered system from the user's viewpoint. The OpsCon document is used to communicate overall quantitative and qualitative system characteristics to the acquirer, user, supplier and other organizational elements. (ISO/IEC 2011)
+- ![image](https://user-images.githubusercontent.com/89869300/213949029-56fafc0b-52b9-420a-844a-2b40b5a7354a.png)
+- Process Approach:
+- 1. Review/understand mission, vision, and ConOps. 
+  2. Identify and define gaps/opportunities related to future evolution of the strategy. 
+  3. Examine and evaluate the solution space.
+  4. Perform modeling, simulation, and analytical techniques.
+  5. Define operational concept/market strategy/business models. 
+  6. Evaluate the set of alternatives/select. 
+  7. Feedback 
+  8. Define preliminary concept, support, and retirement. 
+- https://www.sebokwiki.org/wiki/Business_or_Mission_Analysis
+
