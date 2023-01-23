@@ -65,6 +65,27 @@
 - https://www.bridging-the-gap.com/business-analysis-process/
 
 ## Research / Information Literacy
+- Topic
+> - CRI Skill: Research
+> - Description  
+> - Identifying and collecting credible, reliable information from many sources
+> - Aspects
+> - Collect
+> - Think about the information and resources needed to help find a solution before researching.
+> - Collect information from different sources (such as books, articles, and websites).
+> - Keep hypothesis in mind while collecting.
+> - Keep track of where all information comes from.
+> - Identify
+> - When information is needed, know where to find different kinds of information.
+> - Use the Internet to find information and evidence for research (e.g. scholarly articles).
+> - Evaluate credibility.
+> - Separate fact from fiction.
+> - Use the library for research.
+> - Action Steps
+> - Explore library resources with an expert 
+> - Learn about academic databases and how to use them 
+> - Get help from the school's writing center to learn how to find and collect information 
+> - For research assignments, gather information from multiple credible resources that support different views
 - https://sites.google.com/site/profvanselow/success/research?pli=1
 
 ## "Software Requirements" Weigers book Ch. 4 The business analyst
