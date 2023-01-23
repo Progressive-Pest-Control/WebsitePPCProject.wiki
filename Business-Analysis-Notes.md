@@ -37,6 +37,27 @@
 ## 29148-2018 9.3 Business requirements specification (BRS) content
 
 ## An Introduction to Business Analysis and the Business Analyst Framework
+- ![image](https://user-images.githubusercontent.com/89869300/213952501-cabd89a7-7614-4478-b06f-9e09fcfbaf95.png)
+- Step 1 - Get Oriented 
+- Clarify the scope, requirements, and business objectives 
+- Take time to get oriented, hours, days, or even weeks. Be an effective and confident contributor on the project. 
+- Clarify your role, create deliverables that meet stakeholder needs.
+- Determine primary stakeholders.
+- Understand project history 
+- Understand existing systems and business processes. Clear picture of the current state that needs to change. 
+- Step 2 - Discover the Primary Business Objectives
+- Uncover and get agreement on the business needs early in the project before the scope is defined. This is a step in the direction of a successful project. 
+- Discover the "WHY" behind the project.
+- Ensure business community has a shared understanding of the business objectives. 
+- Ensure business objectives are clear and actionable.
+- Step 3 - Define Scope
+- Scope makes the business needs tangible in such a way that multiple project team participants can envision their contribution to the project and the implementation. 
+- Define a solution to implement the primary business objectives. 
+- Draft a scope statement and review it with key business and technology stakeholders. Ensure everyone is on board via sign off or buy in. 
+- Confirm the business case,
+- Step 4 - Formulate Your Business Analysis Plan
+
+
 - https://www.bridging-the-gap.com/business-analysis-process/
 
 ## Research / Information Literacy
