@@ -30,5 +30,26 @@
   8. Define preliminary concept, support, and retirement. 
 - https://www.sebokwiki.org/wiki/Business_or_Mission_Analysis
 
+## 29148-2018 6.2 Business or mission analysis process
+
+## 29148-2018 8.2.2 BRS example outline
+
+## 29148-2018 9.3 Business requirements specification (BRS) content
+
+## An Introduction to Business Analysis and the Business Analyst Framework
+- https://www.bridging-the-gap.com/business-analysis-process/
+
+## Research / Information Literacy
+- https://sites.google.com/site/profvanselow/success/research?pli=1
+
+## "Software Requirements" Weigers book Ch. 4 The business analyst
+
+## "Software Requirements" Weigers book Ch. 5 Establishing the business requirements
+
+
+
+
+
+
 - https://github.com/Progressive-Pest-Control/WebsitePPCProject/issues/1
 
