@@ -113,11 +113,19 @@
 > > - Quality control measures
 
 ## Literacy Skills 
-> > - In the world where information is readily available at our finger tips, having exceptional information literacy skills is vital in the success of any Business Requirements Specification and software development projects. 
+> > - In the world where information is readily available at our finger tips, having exceptional information literacy skills is vital in the success of any Business Requirements Specification and software development projects. This ensures that one is equipped with the skills to navigate through information to gain new knowledge in order to understand a problem, seek, and implement a solution. All while ensuring profession and academia integrity.  
 
 > > - "Information literacy is the set of integrated abilities encompassing the reflective discovery of information, the understanding of how information is produced and valued, and the use of information in creating new knowledge and participating ethically in communities of learning." (ALA, 2016)
 
-> > - 
+> > - Determine the extent and nature of information needed = IDENTIFY / NEED / KNOW
+
+> > - Access the needed information effectively and efficiently = FIND / ACCESS
+
+> > - Evaluate information and its sources critically and incorporate selected information into one’s knowledge base  = EVALUATE
+
+> > - Use information effectively to accomplish a specific purpose = APPLY / USE
+
+> > - Understand the economic, legal, and social issues surrounding the use of information, and access and use information ethically and legally = ACKNOWLEDGE / ETHICS
 
  
 
