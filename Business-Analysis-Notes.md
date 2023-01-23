@@ -88,6 +88,11 @@
 > - For research assignments, gather information from multiple credible resources that support different views
 - https://sites.google.com/site/profvanselow/success/research?pli=1
 
+- Information Literacy and Organization 
+> - Definitions:
+> > Information Literacy: Information literacy is a set of abilities requiring individuals to "recognize when information is needed and have the ability to locate, evaluate, and use effectively the needed information.“ (ALA, 1989)
+> > Information Literacy Redefined: "Information literacy is the set of integrated abilities encompassing the reflective discovery of information, the understanding of how information is produced and valued, and the use of information in creating new knowledge and participating ethically in communities of learning." (ALA, 2016)
+
 ## "Software Requirements" Weigers book Ch. 4 The business analyst
 
 ## "Software Requirements" Weigers book Ch. 5 Establishing the business requirements
