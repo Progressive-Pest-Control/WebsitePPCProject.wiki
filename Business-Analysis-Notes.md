@@ -133,6 +133,18 @@
 
 ## "Software Requirements" Weigers book Ch. 5 Establishing the business requirements
 
+### Establishing the business requirements
+
+- Chapter describes the vision and scope document, a deliverable that contains the project's business requirements. 
+
+### Defining business requirements
+
+- Set of information that, in aggregate, describes a need that leads to one or more projects to deliver a solution and the desired ultimate business outcomes. 
+
+- Business requirements issues must be resolved before the functional and nonfunctional requirements can be fully specified. 
+
+
+
 # My Business Analysis
 ##  Preparing to create the BRS:
 - In order to create a Business Requirements Specification it is important to have a thorough understanding of what a BRS is. This took hours of research, note-taking, and practice implementation to craft this ever so important skill in the software testing and software development world. 
