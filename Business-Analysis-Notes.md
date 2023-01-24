@@ -96,6 +96,21 @@
 - https://sites.google.com/site/profvanselow/success/research?pli=1
 
 ## "Software Requirements" Weigers book Ch. 4 The business analyst
+### The Business Analyst
+- The business analyst is the individual who has the primary responsibility to elicit, analyze, document, and validate the needs of the project stakeholders. 
+- Interpreter through which requirements flow between the customer community and software development team. 
+- Collecting and disseminating product information. 
+### The business analyst's tasks:
+- Define business requirements
+- Plan the requirements approach 
+- Identify project stakeholders and user classes
+- Elicit requirements 
+- Analyze requirements
+- Document requirements 
+- Communicate requirements 
+- Lead requirements validation 
+- Facilitate requirements prioritization
+- Manage requirements 
 
 ## "Software Requirements" Weigers book Ch. 5 Establishing the business requirements
 
