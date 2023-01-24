@@ -143,6 +143,40 @@
 
 - Business requirements issues must be resolved before the functional and nonfunctional requirements can be fully specified. 
 
+- Display the business objectives, vision, and scope highlights in every requirements elicitation session. 
+
+### Identifying desired business benefits
+
+- Set measurable targets with business objectives. 
+- Define success metrics that allow you to measure whether you are on track.
+- Business requirements come from various places such as, funding sponsors, corporate executives, marketing managers, or product visionaries. 
+- The BA ensures right stakeholders are setting the business requirements and facilitate elicitation, prioritization, and conflict resolution. 
+
+### Product vision and project scope
+
+- The product vision succinctly describes the ultimate product that will achieve the business objectives. 
+- The vision describes what the product is about and what it ultimately could become. 
+- The project scope identifies what portion of the ultimate product vision the current project or development iteration will address. 
+- The statement of scope draws the boundary between what's in and what's out for this project. 
+
+### Conflicting business requirements 
+
+![image](https://user-images.githubusercontent.com/89869300/214405866-61857719-e490-4707-b475-66a76a47ce2c.png)
+
+- Business requirements collected from multiple sources might conflict. 
+- The project's decision makers shouldn't expect the software team to resolve conflicts among various stakeholders. 
+- Flag conflicting business objectives. 
+
+### Vision and scope document 
+
+- The vision and scope document collects the business requirements into a single deliverable that sets the stage for the subsequent development work. 
+- The owner of the vision and scope document is the project's executive sponsor, funding authority, or someone in a similar role. 
+- Input to the business requirements should come from people who have a clear sense of why they are undertaking the project. 
+
+![image](https://user-images.githubusercontent.com/89869300/214408039-fd8cfce4-71fc-49fe-805f-09ebef4803f1.png)
+
+
+
 
 
 # My Business Analysis
