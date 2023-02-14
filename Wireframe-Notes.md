@@ -35,3 +35,4 @@
 - -- High-fidelity interactivity frees the designer to focus on observing the test instead of thinking about what should come next.
 - -- Interactive-prototype testing is less likely to be affected by human error.
 - -- Patents. 
+# Process taken to design sketch diagram 
