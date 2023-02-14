@@ -35,4 +35,5 @@
 - -- High-fidelity interactivity frees the designer to focus on observing the test instead of thinking about what should come next.
 - -- Interactive-prototype testing is less likely to be affected by human error.
 - -- Patents. 
-# Process taken to design sketch diagram 
+# Process for Sketch Diagram
+- For the sketch diagram, I created 4 screens which incorporated the websites homepage, client portal login, client portal page, and pay my bill page. My approach to designing this diagram was heavy research on competitors websites and walking myself through each page on a live website. Research on competitors websites allowed me to see what works well for them and what doesn't where we could incorporate improvements in our design. Walking myself through each page ensured that I did not miss any steps needed to get from page to page and ultimately "pay my bill." 
