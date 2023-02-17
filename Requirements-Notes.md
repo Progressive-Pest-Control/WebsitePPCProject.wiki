@@ -32,10 +32,6 @@
 - -- it can be verified
 ![image](https://user-images.githubusercontent.com/89869300/219772058-8ba846d0-17ca-49ef-98f2-9caa51a456eb.png)
 - CITATION: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8559686
-
-
-
-
 ## Characteristics of individual requirements 
 ## Requirements language criteria 
 ## Requirements attributes 
