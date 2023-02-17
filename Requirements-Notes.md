@@ -10,7 +10,16 @@
 - Software requirements are uniquely identified to ensure management throughout entire life cycle of the feature / software. 
 ![image](https://user-images.githubusercontent.com/89869300/219754398-5af11827-b551-42e3-956c-2aaffc335baa.png) 
 ## Product and Process Requirements 
+- A product requirement is a need or constraint on the software to be developed.
+- A process requirement is essentially a constraint on the development of the software.
+- Some software requirements generate implicit process requirements. Ex: The choice of verification technique is one example. 
 ## Functional and Nonfunctional Requirements 
+- Functional requirements describe the functions that the software is to execute.
+- Known as capabilities or features.
+- A functional requirement can also be described as one for which a finite set of test steps can be written to validate its behavior. 
+- Nonfunctional requirements are the ones that act to constrain the solution. 
+- Nonfunctional requirements are known as constraints or quality requirements.
+- Classified by -- performance, maintainability, safety, reliability, security, and interoperability requirements. 
 ## Requirements Construct 
 ## Characteristics of individual requirements 
 ## Requirements language criteria 
