@@ -21,6 +21,19 @@
 - Nonfunctional requirements are known as constraints or quality requirements.
 - Classified by -- performance, maintainability, safety, reliability, security, and interoperability requirements. 
 ## Requirements Construct 
+- Well formed stakeholder requirements, systems requirements, and system element requirements shall be developed. 
+- This practice contributes to requirements validation.
+- Ensures requirements accurately capture stakeholder needs. 
+- Well formed specified requirement contains one or more of the following:
+- -- it shall be met or possessed by a system to solve a problem, achieve an objective or address a stakeholder concern
+- -- it is qualified by measurable conditions
+- -- is it bounded by constraints
+- -- defines the performance of the system when used by a specific stakeholder but not a capability of the user, operator, or other stakeholder. 
+- -- it can be verified
+![image](https://user-images.githubusercontent.com/89869300/219772058-8ba846d0-17ca-49ef-98f2-9caa51a456eb.png)
+
+
+
 ## Characteristics of individual requirements 
 ## Requirements language criteria 
 ## Requirements attributes 
