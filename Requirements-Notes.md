@@ -9,7 +9,6 @@
 - Requirements have behavioral properties. 
 - Software requirements are uniquely identified to ensure management throughout entire life cycle of the feature / software. 
 ![image](https://user-images.githubusercontent.com/89869300/219754398-5af11827-b551-42e3-956c-2aaffc335baa.png) 
-CITATION: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8559686
 ## Product and Process Requirements 
 - A product requirement is a need or constraint on the software to be developed.
 - A process requirement is essentially a constraint on the development of the software.
@@ -32,6 +31,8 @@ CITATION: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8559686
 - -- defines the performance of the system when used by a specific stakeholder but not a capability of the user, operator, or other stakeholder. 
 - -- it can be verified
 ![image](https://user-images.githubusercontent.com/89869300/219772058-8ba846d0-17ca-49ef-98f2-9caa51a456eb.png)
+- CITATION: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8559686
+
 
 
 
