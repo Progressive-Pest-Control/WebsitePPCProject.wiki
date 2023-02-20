@@ -58,7 +58,7 @@ and ambiguous logical statements (such as ‘or’, ‘and/or’);
 - — comparative phrases (such as 'better than', 'higher quality');
 - — loopholes (such as 'if possible', 'as appropriate', 'as applicable');
 - — terms that imply totality (such as ‘all’, ‘always’, ‘never’, and ‘every’);
-- - incomplete references (not specifying the reference with its date and version number; not specifying just the applicable parts of the reference to restrict verification work). 
+- -- incomplete references (not specifying the reference with its date and version number; not specifying just the applicable parts of the reference to restrict verification work). 
 
 ## Requirements attributes 
 # Sample Requirements Statement 
