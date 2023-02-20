@@ -48,16 +48,16 @@
 - What is needed not how 
 - What is needed for system of interest / not include design decisions 
 - Unbounded / ambiguous terms:
-- superlatives (such as 'best', 'most');
-— subjective language (such as 'user friendly', 'easy to use', 'cost effective');
-— vague pronouns (such as 'it', 'this', 'that');
-— ambiguous terms such as adverbs and adjectives (such as 'almost always', 'significant', 'minimal')
+- - superlatives (such as 'best', 'most');
+- — subjective language (such as 'user friendly', 'easy to use', 'cost effective');
+- — vague pronouns (such as 'it', 'this', 'that');
+- — ambiguous terms such as adverbs and adjectives (such as 'almost always', 'significant', 'minimal')
 and ambiguous logical statements (such as ‘or’, ‘and/or’);
-- Consider multiple requirements when encountering terms such as ‘or’, ‘and’, or ‘and/or’.
-— open-ended, non-verifiable terms (such as 'provide support', 'but not limited to', 'as a minimum');
-— comparative phrases (such as 'better than', 'higher quality');
-— loopholes (such as 'if possible', 'as appropriate', 'as applicable');
-— terms that imply totality (such as ‘all’, ‘always’, ‘never’, and ‘every’);
+- - Consider multiple requirements when encountering terms such as ‘or’, ‘and’, or ‘and/or’.
+- — open-ended, non-verifiable terms (such as 'provide support', 'but not limited to', 'as a minimum');
+- — comparative phrases (such as 'better than', 'higher quality');
+- — loopholes (such as 'if possible', 'as appropriate', 'as applicable');
+- — terms that imply totality (such as ‘all’, ‘always’, ‘never’, and ‘every’);
 
 ## Requirements attributes 
 # Sample Requirements Statement 
