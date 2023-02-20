@@ -48,7 +48,7 @@
 - What is needed not how 
 - What is needed for system of interest / not include design decisions 
 - Unbounded / ambiguous terms:
-- — superlatives (such as 'best', 'most');
+- superlatives (such as 'best', 'most');
 — subjective language (such as 'user friendly', 'easy to use', 'cost effective');
 — vague pronouns (such as 'it', 'this', 'that');
 — ambiguous terms such as adverbs and adjectives (such as 'almost always', 'significant', 'minimal')
