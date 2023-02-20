@@ -59,8 +59,24 @@ and ambiguous logical statements (such as ‘or’, ‘and/or’);
 - — loopholes (such as 'if possible', 'as appropriate', 'as applicable');
 - — terms that imply totality (such as ‘all’, ‘always’, ‘never’, and ‘every’);
 - -- incomplete references (not specifying the reference with its date and version number; not specifying just the applicable parts of the reference to restrict verification work). 
-
 ## Requirements attributes 
+- Well formed requirements should include descriptive attributes defined to assist in identifying relevant requirements and to help in understanding and managing the requirements. 
+- Important examples of requirements attributes include:
+- -- Identification
+- -- Version Number 
+- -- Owner 
+- -- Stakeholder Priority
+- -- Risk 
+- -- Rationale 
+- -- Difficulty 
+- -- Type 
+- Important examples of the requirements type attribute include: 
+- -- Functional / Performance 
+- -- Interface
+- -- Process Requirements
+- -- Quality 
+- -- Usability / Quality-in-Use Requirements
+- -- Human Factors Requirements 
 # Sample Requirements Statement 
 ## Characteristics of this individual requirements 
 ## Requirements language criteria 
