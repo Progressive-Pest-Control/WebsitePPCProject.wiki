@@ -78,6 +78,7 @@ and ambiguous logical statements (such as ‘or’, ‘and/or’);
 - -- Usability / Quality-in-Use Requirements
 - -- Human Factors Requirements 
 # Sample Requirements Statement 
+- To maintain ADA compliance, the organization shall allow keyboard navigation abilities ensuring access to web content if mouse or trackpad not accessible.  
 ## Characteristics of this individual requirements 
 ## Requirements language criteria 
 ## Requirements attributes
