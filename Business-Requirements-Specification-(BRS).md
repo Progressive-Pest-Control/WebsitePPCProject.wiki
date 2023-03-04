@@ -34,7 +34,7 @@ and which metrics can be used to measure the project's success. Stakeholder Requ
 ### 9.2.3 Definitions 
 - Provide definitions for any words or phrases that have special meaning beyond normal dictionary definitions. 
 ### 9.2.4 References 
-Include the following information regarding references:
+- Include the following information regarding references:
 a) provide a complete list of all documents referenced elsewhere;
 b) identify each document by title, report number (if applicable), date and publishing organization; and
 c) specify the sources from which the references can be obtained.
