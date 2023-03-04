@@ -20,4 +20,27 @@
 - NOTE 2 The BRS is often identified with the stakeholder requirement specification (StRS) in many industries. Users of this document can combine the StRS with BRS according to the users’ environment.
 - NOTE 3 The stakeholder requirements and business requirements are distinguished in The Guide to the Business Analysis Body of Knowledge (BABOK) as follows: Business Requirements are high-level statements of the goal, objectives, or needs of the enterprise. They describe why a project is initiated, what the project will achieve,
 and which metrics can be used to measure the project's success. Stakeholder Requirements are statements of the needs of a particular stakeholder or class of stakeholders. They describe the needs that a given stakeholder has and how that stakeholder will interact with a solution. Stakeholder Requirements serves as a bridge between Business Requirements and the various classes of solution requirements.
+### 8.2.2 BRS example outline 
+![image](https://user-images.githubusercontent.com/89869300/222930372-62111bdb-8e90-4eec-b77d-5d5613b02b0d.png)
+# 29148-2018 9.2
+## General content 
+### 9.2.1 Identification 
+- Title 
+- Revision notice 
+### 9.2.2 Front matter 
+- Table of contents
+- a list of figures 
+- a list of tables 
+### 9.2.3 Definitions 
+- Provide definitions for any words or phrases that have special meaning beyond normal dictionary definitions. 
+### 9.2.4 References 
+Include the following information regarding references:
+a) provide a complete list of all documents referenced elsewhere;
+b) identify each document by title, report number (if applicable), date and publishing organization; and
+c) specify the sources from which the references can be obtained.
+This information may be provided by reference to an appendix or to another document. The references information should be subdivided into a ’Compliance’ section, containing references to those cited documents containing requirements which are included by that citation and a ‘Guidance’ section, containing reference to those cited documents containing information, but no requirements.
+### 9.2.5 Acronyms and abbreviations 
+- Spell out or define all used in the documents.
+
+
 
