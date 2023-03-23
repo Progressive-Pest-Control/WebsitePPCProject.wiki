@@ -47,9 +47,34 @@
 - Describe the overall strategy for the organization level decisions on common bases for multiple information systems. It should include the following items. a) project portfolio – when multiple system projects are running or planned to pursue the same business goal, the priority, relative positioning and possible constraints come from the portfolio management strategy. b) long term system plan – when common system infrastructure or architecture has been decided or planned, it should be described as constraints on possible design decisions. c) database configuration – an organization level database configuration plan and possible constraints on availability and accessibility of organization global data should be specified.
 # 4. Business operational requirements
 ## 1. Business processes
+1.1.1 Job site (Residential / Commercial): system will support job descriptions, client information including address, phone numbers, various job notes. 
+1.1.2 Payroll - system will track employee hours 
+1.1.3 Payment center - system will allow PPC customers to pay online
+1.1.4 Client portal - system will allow PPC customers to access their own portal
+1.1.5 Employee portal - system will allow PPC employees to access their own portal
+1.1.6 New website / portal will allow PPC to go e-doc
+1.1.7 Call customers before arrival to job site
 ## 2. Business operational policies and rules
+- 2.1.1 PPC has to be registered, licensed, and insured in order to do business in the state of Michigan
+- 2.1.2 Owner has to pass state exam every 3 years in order to handle chemicals and service accounts
+- 2.2.1 PPC's personal policy is to provide customers with outstanding service in a prompt effective manner. 
+- 2.2.2 Treat customers how I would want to be treated
+- 2.2.3 If client's like you they are more apt to stay a customer for many years
+- Terminate existing QuickBooks system 
+- Branch PPC data into new system
 ## 3. Business operational constraints
+- Job complaints will be completed with 48 hours of request and take highest priority on the PPC schedule. 
+- Every chemical application shall be documented and recorded in our system 
+- Every job shall be documented and recorded in our system
+- Every client shall be notified about the possible side effects to chemical treatments whether inside or outside
+- Jobs shall be completed on time 
+- Employees shall arrive to jobs on time
 ## 4. Business operational modes
+- PPC will default back to current methods in the event of unsteady conditions. 
+- If the PPC system goes down we will reach out to customers prior to arrival at job site. 
+- Provide written documentation of job and its completion for PPC record and PPC client record 
+- Manual input into system once live again 
+- Allow for cash, check, if system is down. 
 # 5. Business operational quality
 # 6. Business structure
 # 5. Preliminary operational concept of proposed system
