@@ -1,3 +1,5 @@
+## User Characteristics https://github.com/Progressive-Pest-Control/WebsitePPCProject/wiki/User-Characteristics
+
 ## General Techniques 
 - The word "elicit" means "to draw out," "to call forth," or "to evoke."
 - The elicitation process actively engages stakeholders and promotes collaboration, encouraging conflicting opinions to reach a consensus. 
