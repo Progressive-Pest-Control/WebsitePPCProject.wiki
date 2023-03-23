@@ -44,4 +44,11 @@
 - Job shadow Patrick Van Tiem 
 - On the job, in the office doing bookwork, gathering supplies.
 - Observe interactions with clients 
-- Observe interactions with the current system  
+- Observe interactions with the current system 
+- Mockup / Prototype:
+- Wireframes
+- Prototype website 
+- User stories: 
+- Gather user stories via Patrick Van Tiem, past employees, current clients. 
+- Document user stories via sticky notes / bulletin board / GitHub 
+
