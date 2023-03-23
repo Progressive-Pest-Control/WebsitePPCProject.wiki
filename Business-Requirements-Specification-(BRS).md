@@ -29,8 +29,22 @@
 - PPC must abide by environmental laws. 
 - All this information / licenses must be displayed on PPC website.   
 ## 2. Mission, goals, and objectives
+- Improved internal system
+- Attract more customers via website / marketing
+- Client portal to allow various new features for current PPC clients including job scheduler, job information, pest control help, payment center, ect. 
+- Employee portal to allow various new features for PPC employees including job information, timecards, 401K, pay, ect. 
+- Make day to day operations for employees easier
+- Upgrade system / run faster 
+- Revenue increase 
 ## 3. Business model
+- PPC's business model won't change much through the implementation of a website. 
+- PPC's sales revenue model will remain the same. 
+- PPC is hoping that an online presence will help distribution channels
+- PPC will move from a paper business to an e-doc business.
+- PPC product and services will remain the same 
+- PPC customers will have the ability to pay online using CC / Debit card.  
 ## 4. Information environment
+- Describe the overall strategy for the organization level decisions on common bases for multiple information systems. It should include the following items. a) project portfolio – when multiple system projects are running or planned to pursue the same business goal, the priority, relative positioning and possible constraints come from the portfolio management strategy. b) long term system plan – when common system infrastructure or architecture has been decided or planned, it should be described as constraints on possible design decisions. c) database configuration – an organization level database configuration plan and possible constraints on availability and accessibility of organization global data should be specified.
 # 4. Business operational requirements
 ## 1. Business processes
 ## 2. Business operational policies and rules
@@ -162,6 +176,7 @@ F) Pesticides
 
 ## 8.1 Acronyms and abbreviations
 - PPC: Progressive Pest Control 
+- CC: Credit Card 
 
 
 
