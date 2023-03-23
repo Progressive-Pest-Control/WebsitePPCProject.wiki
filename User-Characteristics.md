@@ -23,3 +23,25 @@
  -- Educational level varies from non-educated to Doctors / Masters
  -- Several PPC clients have known disabilities. Blind, health problems, prosthetics, prohibiting their abilities to use website. Must have accessibility features. 
 ## Elicitation Plan 
+- Techniques to be implemented: brainstorming, document analysis, interviews, observation, survey.
+- Brainstorm: 
+- Spence Van Tiem will complete individual brainstorming sessions to bring about requirements.  
+- Patrick Van Tiem will complete individual brainstorming sessions to bring about requirements. 
+- At a minimum, three sessions will be completed individually. Record results.
+- Interviews: 
+- Spence Van Tiem and Patrick Van Tiem will complete three interviews together. Sample questions to ask Patrick. 
+- What is the most important website feature? 
+- Which competitors website is most appealing to you? 
+- Why will a new website allow PPC to grow as a business?
+- What should your employees be able to do on the new website?
+- What should your clients be able to do on the new website?
+- How do you do your internal management? Jobs, bills, client information, ect
+- Document Analysis: 
+- Spence and Patrick will together review all existing documentation at hand, identify how these documents can be converted to e-docs. PPC goal is to be paperless. 
+- Survey:
+- Customer survey -- questions about clients thoughts on implementing website, going paperless, client portal, ect. 
+- Observation: 
+- Job shadow Patrick Van Tiem 
+- On the job, in the office doing bookwork, gathering supplies.
+- Observe interactions with clients 
+- Observe interactions with the current system  
