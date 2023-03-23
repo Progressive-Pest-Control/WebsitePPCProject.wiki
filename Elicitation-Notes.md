@@ -23,6 +23,10 @@
 - Regulators: Many domains, such as banking and public transport, are regulated. These individuals are responsible for making sure the software complies with requirements of the regulatory authorities. 
 - Software Engineers: These individuals develop the software. 
 ## Identifying Stakeholders
+- Project stakeholders are the most critical people who play a role in your project's success. Stakeholders are any group of people that can have an influence or can be influenced by the project. 
+- Internal vs. External Stakeholders
+- Internal = Project team, manager, sponsor, internal teams.
+- External = External clients, end-user, subcontractors, government supplier, community. 
 ## Sources 
 - Requirements have many sources in typical software, it is essential that all sources be identified and evaluated. 
 - Goals: The term "goal" "business concern" or "critical success factor" refers to the overall, high-level objectives of the software. A feasibility study is a low-cost way of doing this. 
