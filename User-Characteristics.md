@@ -4,8 +4,7 @@
 - End-user - current clients, prospective clients, and employees will use the website when it is deployed accessing the client portal, employee portal, and future / potential clients will have the ability to interact with the website. 
 ## User Characteristics 
 - Patrick Van Tiem / Employees 
- 
-Educational level - high school diploma  
+ Educational level - high school diploma  
 30 years experience working within QuickBooks / PPC internal system
 
 ## Elicitation Plan 
