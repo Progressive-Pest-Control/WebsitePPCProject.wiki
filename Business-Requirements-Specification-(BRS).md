@@ -76,7 +76,13 @@
 - Manual input into system once live again 
 - Allow for cash, check, if system is down. 
 # 5. Business operational quality
+- PPC has a high level of urgency and reliability. Those are the two most business operational qualities. 
+- PPC clients need service immediately (depending on insect problem) and need pesticides to take care of problem. Must be reliable. 
 # 6. Business structure
+- Owner - Patrick Van Tiem 
+- Field Technicians - responsible for all jobs 
+- Secretary - responsible for scheduling, phone calls, books, and various other data logging
+- Pesticide center - responsible for providing all of PPC's chemicals, traps, and baits
 # 5. Preliminary operational concept of proposed system
 
 ## 5.1 Preliminary operational concept
