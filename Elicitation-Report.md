@@ -59,5 +59,12 @@
 - Patrick Van Tiem - Owner
 - PPC customer - User
 - PPC employee - User
+- Business Rules: 
+- PPC must be under specific licensing according to Michigan Agriculture Department.
+- PPC must abide by all Michigan Agriculture Departments law specific to Pest Control companies.
+- PPC employees must have there technician license.
+- PPC must use law abiding pesticides.
+- PPC must abide by environmental laws.
+- All this information / licenses must be displayed on PPC website.
 
 
