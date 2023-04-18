@@ -126,5 +126,65 @@ particular severity level remain open against high-priority requirements, althou
 - Assess the system for compliance with non-functional requirements
 - Deploy the system
 - Assess operability and supportability of the system.
- 
+
+# PPC Validation Report
+- Describe how the requirements engineering process supports the validation of behavioral requirements:
+- As mentioned, validation is the process of confirming that the documented requirements match their stakeholders needs, whether the right requirements have been specified. The third step in the requirements engineering process is verification and validation. This step in the process ensures the software is implementing the right functions. Requirements must go through the validation stage, otherwise there is the potential for time-consuming and expensive reworks. 
+## Group Review
+- During the validation phase the group that was present was Patrick Van Tiem, owner of Progressive Pest Control and majority stakeholder, the developer, Spence Van Tiem, Blake Van Tiem, who is a Progressive Pest Control employee and will be a user of the system, and a Progressive Pest Control customer who is a friend and has been with the company for over 20 years. The composition of the group includes the majority stakeholder Patrick who is paying for the system to be implemented and has the end say in validating all of the requirements. The developer, myself to conduct a successful review and provide technical specification, documentation, and input when needed, and the two main users, an employee/customer who will be using the system on a day to day basis. 
+## Notes from Validation Review:
+- HTML and CSS code for compliance with the W3C standards.
+- HTML validator
+- CSS validator 
+- Individual page validation, home page, contact us page, menu, about us, estimate page, bug page, at home diagnostic page. 
+- Employee portal
+- Hours log
+- Schedule 
+- Benefits 
+- Job descriptions 
+- Client job information 
+- Client job notes 
+- GPS? 
+- Client portal 
+- Payment 
+- Scheduler
+- Job descriptions 
+- Job log
+- Job information 
+- Notes
+- Client information
+## Prototyping
+- No prototype has been developed but the review team outlined the website prototype for both the alpha and beta stages and will look to roll that out when applicable. 
+## ABET
+- Public health & safety factors to be included in website:
+- Try pest prevention first:
+- Remove sources of food, water and shelter.
+- Store food in sealed plastic or glass containers. Garbage containing food scraps should be placed in tightly covered trash cans. Remove garbage regularly from your home.
+- Fix leaky plumbing and don't let water accumulate anywhere in the home. Don't let water collect in trays under your house plants or refrigerator. Don't leave pet food and water out overnight.
+- Clutter provides places for pests to breed and hide and makes it hard to get rid of them. Get rid of things like stacks of newspapers, magazines, or cardboard.
+- Close off places where pests can enter and hide. For example, caulk cracks and crevices around cabinets or baseboards. Use steel wool to fill spaces around pipes. Cover any holes with wire mesh.
+- Learn about the pests you have and options to control them.
+- Check for pests in packages or boxes before carrying them into your home.
+- Keep pets and children away from areas where pesticides have been applied.
+- After preventive steps have been taken, you can use baits as a first line of chemical defense against insects or rodents.
+- These are often effective and can be used with low risk of exposure to the pesticide, as long as they are kept out of the reach of children and pets.
+- Other relatively low-risk pesticides are available for some pests. Consult your local cooperative extension service office for recommendations suitable for your area.
+- Pesticides not contained in baits or traps should generally only be applied to targeted locations, not sprayed over the whole room.
+- Use fogging devices only when absolutely necessary.
+- Always read and follow the pesticide label's instructions and safety warnings.
+- Use ready-to-use products (i.e., no mixing needed) whenever possible.
+- If you hire any outside persons to help control pests, ask them to find and correct the source of the problem before applying pesticides.
+- For example, you might have to repair a leaky toilet to remove a water source.
+- Ask them to use baits and crack and crevice treatments when feasible.
+- Only apply chemicals approved for use in homes.
+- The label will list where the chemical may be used.
+- Write down the name and EPA registration number of any chemical used by someone you hire. You will need this information if you decide to look up more information on the pesticide.
+- The pest control operator should be able to provide information about the chemical, such as the material safety data sheet.
+- dispose of leftovers
+- Don't use outdoor chemicals indoors
+- twice as much is not better
+- don't transfer pesticides to other containers 
+
+
+
 
