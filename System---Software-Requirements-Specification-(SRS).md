@@ -35,6 +35,14 @@ This system is intended to be used by individuals in the Metro Detroit area.
 9. Transfer of data from 2000 version QuickBooks. 
 10. Paper business nothing done online. 
 ### 1.4 Definitions 
+1. Progressive Pest Control: Pest control company servicing the Metro Detroit area for carpenter ants, bees, wasps, mosquitos, rats, mice, and other select inspects and critters. 
+2. User interface: UI is the point of contact between humans and computers. Ex. screens, sounds, overall style, and responsiveness are all elements of UI. 
+3. Database: an organized collection of structured information, data, typically stored electronically in a computer system. 
+4. Pest control: is the regulation or management of a species defined as a pest; such as any animal, plant or fungus that impacts adversely on human activities or environment. 
+5. Action Thresholds: An action threshold is the point at which a pro takes action to reduce a pest's numbers. 
+6. Application: Applying a product to manage pests. 
+7. Bait: A product manufactured with food or other materials that pests consume. They often contain an active ingredient that helps control the pests. Other baits may not contain an active ingredient and are used for monitoring pest activity.
+8. Bait stations: Bait stations are containers used to house bait for pests such as ants, cockroaches or rodents.  Stations vary in appearance depending on type and model. Typically placed near harborage areas, a bait station should allow for easy monitoring of bait levels, sometimes by using clear view ports.
 # References 
 # Requirements 
 ## 3.1 Functions 
