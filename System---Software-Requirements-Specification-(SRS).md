@@ -24,6 +24,16 @@ This system is intended to be used by individuals in the Metro Detroit area.
 
 3. PPC Clients / Employees / End-users -- This group of users is where PPC may encounter significant problems -- Avg. Client age 55 and older -- May not have access to internet / reliable computer -- 35% of customers over age 65 may have little to none experience with computers, internet, websites, ect. - Educational level varies from non-educated to Doctors / Masters -- Several PPC clients have known disabilities. Blind, health problems, prosthetics, prohibiting their abilities to use website. Must have accessibility features.
 ### 1.3.4 Limitations 
+1. Interfacing the database with the UI
+2. Connecting the client and employee portals to the Web app. 
+3. Interfacing the online payment and credit card authenticator. 
+4. Safety and security for client data. 
+5. Storing personal information including payment information, email, addresses, names. 
+6. No software team to maintain web app.
+7. Post deployment all new releases will come from PPC internal. 
+8. Current systems very outdated. 2000 Dell. 
+9. Transfer of data from 2000 version QuickBooks. 
+10. Paper business nothing done online. 
 ### 1.4 Definitions 
 # References 
 # Requirements 
