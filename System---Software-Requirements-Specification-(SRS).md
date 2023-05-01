@@ -90,6 +90,7 @@ Use case summary: Use case #A1-0001, allows a PPC client with a valid account # 
 
 Use case diagram:
 
+![image](https://user-images.githubusercontent.com/89869300/235477202-e913a96b-1719-410b-a965-59fe22aee2a0.png)
 
 
 
