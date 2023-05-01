@@ -111,7 +111,10 @@ Use case diagram:
 3. The system shall have a time to interact of 1.5s or less. 
 4. The system shall maintain an error rate of 1% or less. 
 5. The system shall maintain a bounce rate of less than 10%.
-6. The system shall maintain an average time on page of 3 minutes or more. 
+6. The system shall maintain an average time on page of 3 minutes or more.
+7. Payment transaction shall process in less than 3s. 
+8. Schedule requests shall be achieved in less than 3s. 
+9. Automated e-mail shall send within 20-30s of booking or invoice payment.  
 ## 3.3 Usability requirements 
 1. Availability: the system shall be easy to access. The system shall use GoDaddy for the web hosting platform and be compatible with users devices. IOS, Windows, Android, Mobile phone, tablet, laptop, desktop. 
 2. Clarity: The system shall implement simple design which minimizes user distractions and confusions. Easy to understand fonts and color schemes, UI UX design. 
