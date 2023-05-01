@@ -53,6 +53,7 @@ This system is intended to be used by individuals in the Metro Detroit area.
 7. Web Publishing System SRS authored by Joan, Paul, Bobbie, and Charles. Michigan State University Students. 
 # Requirements 
 ## 3.1 Functions 
+
 1. Client pays for invoice via payment portal: #A1-0000: Actor: PPC client (website user): Goal: User pays for completed job through Progressive Pest Control payment portal. 
 
 Preconditions: User is an existing Progressive Pest Control client and has a registered account.
@@ -72,7 +73,7 @@ Use case summary:
 
 Use case #A1-0000, describes the systems ability to allow the user to pay online via the Progressive Pest Control payment portal. The user is paying an invoice for a completed PPC job. Outlined are several preconditions, alternate paths, and postconditions. The actor, needs to be an active PPC client and have a registered or register for an account. Along with a valid account, the user needs a valid credit card to be able to input their information have the system verify it and successfully pay their invoice.
 
-Register client for PPC client portal: #A1-0001: Actor: PPC client (website user): Goal: User registers for the PPC client portal and account creation. Preconditions: User can only register if they are an existing Progressive Pest Control account #.
+2. Register client for PPC client portal: #A1-0001: Actor: PPC client (website user): Goal: User registers for the PPC client portal and account creation. Preconditions: User can only register if they are an existing Progressive Pest Control account #.
 
 User must provide a valid Progressive Pest Control account #
 User must create a valid username.
@@ -92,6 +93,16 @@ Use case diagram:
 
 ![image](https://user-images.githubusercontent.com/89869300/235477202-e913a96b-1719-410b-a965-59fe22aee2a0.png)
 
+3. Client shall be able to login to client portal. 
+4. Employee shall be able to login to employee portal. 
+5. Forgot password
+6. Sign up / register for portals 
+7. Scheduler, schedule job, cancel job (within 24 hours notice), employee schedules. 
+8. Payment authenticator
+9. Automated e-mail generator. 
+10. User clicks
+11. User inputs via keyboard 
+12. User inputs via touch screen
 
 
 ## 3.2 Performance requirements 
