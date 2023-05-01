@@ -164,6 +164,10 @@ Relationships None
 ## 3.5 Logical database requirements 
 The system must store all the user and employee account information records. All the data shall be stored in text-based files. 
 ## 3.6 Design constraints 
+1. Cost: Website will have a hard budget constraint. Budget estimates need to be accurately presented to owner.
+2. Market rates, hourly costs, overall budget
+3. Copyright: copyrights of other competitors may prohibit some functions of the website.
+4. Scope, time, cost, QUALITY.
 ## 3.7 Software system attributes 
 ## 3.8 Supporting information 
 # Verification 
