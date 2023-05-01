@@ -122,7 +122,47 @@ Use case diagram:
 4. Credibility
 5. Relevance: The system shall implement a creative and engaging content to attract new clients. The homepage shall feature an attention grabbing video of PPC. 
 ## 3.4 Interface requirements 
+1. The system is developed for android, ios, and windows. 
+2. The system will integrate JavaScript libraries.
+3. The system will support Windows 32 or 64 bit. 
+4. The system shall integrate third-party plugins for payment center, scheduler, and portals. 
+5. The system will use email format xxxxxxxxxxxxx@your-website.com
+6. Main menu screen
+
+Item Create New Account
+Purpose Allow user to be redirected to the Registration Subsystem (3.1.2)
+Input Mouse click
+Output Redirect the user to the Registration Subsystem (3.1.2)
+Validity Click within the button
+Error Handling There should be no error
+Relationships None 
+
+Item Login with Existing account
+Purpose Allow user to be redirected to the Login Subsystem (3.1.3)
+Input Mouse click
+Output Redirect the user to the Login Subsystem (3.1.3)
+Validity Click within the button
+Error Handling There should be no error
+Relationships None 
+
+Item User ID Field
+Purpose Entry field for the User Login ID
+Input Keyboard
+Output User ID typed is displayed in the text field
+Validity Alphanumeric characters
+Error Handling There should be no error
+Relationships None 
+
+Item Password Field
+Purpose Entry field for the User’s Login Password
+Input Keyboard
+Output User Password will be represented by asterisks
+Validity Alphanumeric characters
+Error Handling There should be no error
+Relationships None 
+
 ## 3.5 Logical database requirements 
+The system must store all the user and employee account information records. All the data shall be stored in text-based files. 
 ## 3.6 Design constraints 
 ## 3.7 Software system attributes 
 ## 3.8 Supporting information 
