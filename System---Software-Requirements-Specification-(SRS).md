@@ -72,6 +72,26 @@ Use case summary:
 
 Use case #A1-0000, describes the systems ability to allow the user to pay online via the Progressive Pest Control payment portal. The user is paying an invoice for a completed PPC job. Outlined are several preconditions, alternate paths, and postconditions. The actor, needs to be an active PPC client and have a registered or register for an account. Along with a valid account, the user needs a valid credit card to be able to input their information have the system verify it and successfully pay their invoice.
 
+Register client for PPC client portal: #A1-0001: Actor: PPC client (website user): Goal: User registers for the PPC client portal and account creation. Preconditions: User can only register if they are an existing Progressive Pest Control account #.
+
+User must provide a valid Progressive Pest Control account #
+User must create a valid username.
+User must create a valid password.
+User must provide valid personal information. (First/last name, address, phone number, email address)
+User must select a security question from the list provided and enter their answer.
+If system validates the users account # and provided information valid, PPC client portal account created, and email confirmation sent to users email address. Alternate Path:
+User doesn’t provide a valid username. User will be notified of the invalid character usage in username and be prompted to reenter a new username.
+User provides an invalid password. User will be notified of the invalid password and provided the valid password format and be prompted to reenter a new password.
+User fails to provide personal information. User will be notified of missing information.
+User fails to provide select security question or provide security answer, User will be notified of missing information.
+System verifies the user is down and is unable to retrieve user registration information. a. User’s device isn’t connected to the network. Notify the user and ask to connect to the network and retry. b. Progressive Pest Control system is down. Notify the user and ask them to call Progressive Pest Control hotline, retry at a later time, or mail in a check. Provide a report button that sends Progressive Pest Control administrator, who will reach out via text / phone call / email for troubleshooting. Postconditions:
+User’s PPC client portal is created, and user can access account via successful login.
+Use case summary: Use case #A1-0001, allows a PPC client with a valid account # to create a client portal account via the online PPC website. The user needs to create valid username and password, provide various accounts of personal information and security questions/answers. After system validation, account will be created, email confirmation sent, and user will be able to login.
+
+Use case diagram:
+
+
+
 
 ## 3.2 Performance requirements 
 ## 3.3 Usability requirements 
