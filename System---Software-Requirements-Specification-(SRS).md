@@ -106,6 +106,9 @@ Use case diagram:
 
 
 ## 3.2 Performance requirements 
+1. The system shall have a time to title of less than 450 ms. 
+2. The system shall have a time to start render of less than 1000 ms. 
+3. The system shall have a time to interact of 1.5s or less. 
 ## 3.3 Usability requirements 
 1. Availability: the system shall be easy to access. The system shall use GoDaddy for the web hosting platform and be compatible with users devices. IOS, Windows, Android, Mobile phone, tablet, laptop, desktop. 
 2. Clarity: The system shall implement simple design which minimizes user distractions and confusions. Easy to understand fonts and color schemes, UI UX design. 
