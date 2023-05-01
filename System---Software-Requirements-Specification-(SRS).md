@@ -55,6 +55,11 @@ This system is intended to be used by individuals in the Metro Detroit area.
 ## 3.1 Functions 
 ## 3.2 Performance requirements 
 ## 3.3 Usability requirements 
+1. Availability: the system shall be easy to access. The system shall use GoDaddy for the web hosting platform and be compatible with users devices. IOS, Windows, Android, Mobile phone, tablet, laptop, desktop. 
+2. Clarity: The system shall implement simple design which minimizes user distractions and confusions. Easy to understand fonts and color schemes, UI UX design. 
+3. Recognition: The system shall keep the user learning curve as short as possible. The website will maintain standard website layout to prevent users from having to learn a new website. 
+4. Credibility
+5. Relevance: The system shall implement a creative and engaging content to attract new clients. The homepage shall feature an attention grabbing video of PPC. 
 ## 3.4 Interface requirements 
 ## 3.5 Logical database requirements 
 ## 3.6 Design constraints 
