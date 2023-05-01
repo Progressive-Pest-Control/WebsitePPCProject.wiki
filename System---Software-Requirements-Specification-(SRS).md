@@ -53,7 +53,11 @@ This system is intended to be used by individuals in the Metro Detroit area.
 7. Web Publishing System SRS authored by Joan, Paul, Bobbie, and Charles. Michigan State University Students. 
 # Requirements 
 ## 3.1 Functions 
-1. Client pays for invoice via payment portal: #A1-0000: Actor: PPC client (website user): Goal: User pays for completed job through Progressive Pest Control payment portal. Preconditions: User is an existing Progressive Pest Control client and has a registered account.
+1. Client pays for invoice via payment portal: #A1-0000: Actor: PPC client (website user): Goal: User pays for completed job through Progressive Pest Control payment portal. 
+
+Preconditions: User is an existing Progressive Pest Control client and has a registered account.
+
+
 User must provide valid username and password to access their client payment portal.
 User must provide valid credit card information.
 If system validates the user credit card information, user prompted to submit payment.
@@ -62,7 +66,10 @@ User doesn’t remember their username or password. User must go through the for
 User provides an invalid credit card. User must be allowed to reenter no more than 3 times. User will be notified that payment processing was unsuccessful. User must call the Progressive Pest Control hotline to pay over the phone or mail in a check.
 System verifies the user is down and is unable to retrieve login or payment information a. User’s device isn’t connected to the network. Notify the user and ask to connect to the network and retry. b. Progressive Pest Control system is down. Notify the user and ask them to call Progressive Pest Control hotline, retry at a later time, or mail in a check. Provide a report button that sends Progressive Pest Control administrator, who will reach out via text / phone call / email for troubleshooting. Postconditions:
 User’s bill will be updated as completed and paid. Invoice will be marked as paid and removed from client’s payment portal.
+
+
 Use case summary:
+
 Use case #A1-0000, describes the systems ability to allow the user to pay online via the Progressive Pest Control payment portal. The user is paying an invoice for a completed PPC job. Outlined are several preconditions, alternate paths, and postconditions. The actor, needs to be an active PPC client and have a registered or register for an account. Along with a valid account, the user needs a valid credit card to be able to input their information have the system verify it and successfully pay their invoice.
 
 
