@@ -169,8 +169,16 @@ The system must store all the user and employee account information records. All
 3. Copyright: copyrights of other competitors may prohibit some functions of the website.
 4. Scope, time, cost, QUALITY.
 ## 3.7 Software system attributes 
-## 3.8 Supporting information 
+1. Available: PPC system shall provide around the clock availability. 
+2. Scalability: PPC system shall provide sufficient infrastructure to support website and visitors. 
+3. Security: PPC system shall implement password encryptions, security questions, data encryption to protect client information. 
+4. PPC system shall implement current trends and technologies. 
+## 3.8 Supporting information
+1. Prototype
+
+https://spencevantiem.wixsite.com/progressive-pest-con 
 # Verification 
+
 # Appendices 
 ## 5.1 Assumptions and dependencies 
 ## 5.2 Acronyms and abbreviations 
