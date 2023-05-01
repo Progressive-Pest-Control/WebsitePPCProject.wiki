@@ -44,6 +44,13 @@ This system is intended to be used by individuals in the Metro Detroit area.
 7. Bait: A product manufactured with food or other materials that pests consume. They often contain an active ingredient that helps control the pests. Other baits may not contain an active ingredient and are used for monitoring pest activity.
 8. Bait stations: Bait stations are containers used to house bait for pests such as ants, cockroaches or rodents.  Stations vary in appearance depending on type and model. Typically placed near harborage areas, a bait station should allow for easy monitoring of bait levels, sometimes by using clear view ports.
 # References 
+1. Orkin.com - https://www.orkin.com/pests/definition-of-terms
+2. SRS Section Explanations Doc - Professor Greenwell 
+3. Draw.io
+4. SWEBOK
+5. Florida Gulf Coast Software Engineering Department
+6. Online Shopping SRS - https://dipeshagrawal.files.wordpress.com/2018/07/docuri-com_online-project.pdf
+7. Web Publishing System SRS authored by Joan, Paul, Bobbie, and Charles. Michigan State University Students. 
 # Requirements 
 ## 3.1 Functions 
 ## 3.2 Performance requirements 
