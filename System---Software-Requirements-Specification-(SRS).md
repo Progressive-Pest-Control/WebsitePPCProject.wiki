@@ -187,4 +187,11 @@ https://spencevantiem.wixsite.com/progressive-pest-con
 
 # Appendices 
 ## 5.1 Assumptions and dependencies 
+1. Internet 
+2. Mobile device, tablet, desktop, laptop. 
+3. Operating system 
+4. Current PPC client for portal 
+5. Current PPC employee for portal
+6. Metro Detroit Residency 
 ## 5.2 Acronyms and abbreviations 
+PPC: Progressive Pest Control 
