@@ -51,6 +51,7 @@ This system is intended to be used by individuals in the Metro Detroit area.
 5. Florida Gulf Coast Software Engineering Department
 6. Online Shopping SRS - https://dipeshagrawal.files.wordpress.com/2018/07/docuri-com_online-project.pdf
 7. Web Publishing System SRS authored by Joan, Paul, Bobbie, and Charles. Michigan State University Students. 
+8. https://www.modernanalyst.com/Careers/InterviewQuestions/tabid/128/ID/1168/What-are-the-four-fundamental-methods-of-requirement-verification.aspx#:~:text=ANSWER,or%20system%20with%20increasing%20rigor.
 # Requirements 
 ## 3.1 Functions 
 
@@ -178,6 +179,11 @@ The system must store all the user and employee account information records. All
 
 https://spencevantiem.wixsite.com/progressive-pest-con 
 # Verification 
+1. Inspection: Inspection is the nondestructive examination of a product or system using one or more of the five senses (visual, auditory, olfactory, tactile, taste).  It may include simple physical manipulation and measurements.
+2. Demonstration: is the manipulation of the product or system as it is intended to be used to verify that the results are as planned or expected.
+3. Test: is the verification of a product or system using a controlled and predefined series of inputs, data, or stimuli to ensure that the product or system will produce a very specific and predefined output as specified by the requirements.
+4. Analysis: is the verification of a product or system using models, calculations and testing equipment.  Analysis allows someone to make predictive statements about the typical performance of a product or system based on the confirmed test results of a sample set or by combining the outcome of individual tests to conclude something new about the product or system.  It is often used to predict the breaking point or failure of a product or system by using nondestructive tests to extrapolate the failure point.
+
 
 # Appendices 
 ## 5.1 Assumptions and dependencies 
