@@ -9,6 +9,11 @@ This system has various features that are geared towards different users. The we
 This system is intended to be used by individuals in the Metro Detroit area. 
 ### 1.3.2 Product functions 
 ### 1.3.3 User characteristics 
+1.  Patrick Van Tiem -- Educational level - high school diploma -- 30 years experience working within QuickBooks / PPC internal system -- Lacking technical experience in computers / will need specific training -- No disabilities
+
+2. Spence Van Tiem -- Senior level Software Engineering Student -- 4 years of undergraduate experience -- 1st time making, managing, and up keeping a business website -- 1st time creating client / employee portals -- No disabilities -- No usability problems -- Significant technical experience with computers / code / website
+
+3. PPC Clients / Employees / End-users -- This group of users is where PPC may encounter significant problems -- Avg. Client age 55 and older -- May not have access to internet / reliable computer -- 35% of customers over age 65 may have little to none experience with computers, internet, websites, ect. - Educational level varies from non-educated to Doctors / Masters -- Several PPC clients have known disabilities. Blind, health problems, prosthetics, prohibiting their abilities to use website. Must have accessibility features.
 ### 1.3.4 Limitations 
 ### 1.4 Definitions 
 # References 
