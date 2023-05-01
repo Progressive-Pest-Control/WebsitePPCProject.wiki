@@ -8,6 +8,15 @@ This software system will be a web application for the business Progressive Pest
 This system has various features that are geared towards different users. The website is intended for the use of attracting potential clients who are seeking pest control services. The website will allow potential customers to learn about PPC, the services they offer, and schedule a job. The client and employee portal are geared towards PPC employees and current clients. These portals will allow for employees and clients to schedule appointments, view schedules, pay current invoices, view previous jobs, update personal information, see job information, employee pay, retirement accounts, manage time off, and submit timecards.
 This system is intended to be used by individuals in the Metro Detroit area. 
 ### 1.3.2 Product functions 
+1. Build a high level functional website for Progressive Pest Control. 
+2. Website shall have pages about us, contact us, schedule a visit, our team, and services offered. 
+3. Website shall have a built in scheduler. 
+4. Website shall have a client portal login which allows current PPC clients to login and schedule appointments, view schedules, pay current invoices, view previous jobs, update personal information, and see job information. 
+5. Website shall accept all credit card payments.
+6. Website shall have credit card authenticator. 
+7. Website shall have automated e-mail responses for booking job, invoices, and updates to account. 
+8. Website shall have an employee portal that allows for employee pay, retirement accounts, manage time off, submit timecards, view job schedule, client information, job information, client accounts, and take on-site payments. 
+9. Website shall use some form of a database.
 ### 1.3.3 User characteristics 
 1.  Patrick Van Tiem -- Educational level - high school diploma -- 30 years experience working within QuickBooks / PPC internal system -- Lacking technical experience in computers / will need specific training -- No disabilities
 
