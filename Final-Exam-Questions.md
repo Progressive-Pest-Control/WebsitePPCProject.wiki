@@ -112,6 +112,51 @@ We can see that these various phases of the SDLC are the process that developmen
 
 # Fundamental Requirements Activities
 ## 3.) What are the (4-5) fundamental requirements activities and how are they performed? (In other words, what is done during the specification / requirements stage of the software development life cycle?) (Within your answer, define a requirement and identify requirements characteristics.)
+
+Software specification - defining what the system should do
+
+The process of establishing what services are required and the constraints on the system's operation and development.
+
+Requirements engineering process:
+
+Feasibility study: is it technically and financially feasible to build the system?
+
+Requirements elicitation and analysis: what do the system stakeholders require or expect from the system?
+
+Requirements specification: defining the requirements in detail
+
+Requirements validation: checking the validity of the requirements
+
+Software design and implementation - defining the organization of the system and implementing the system
+
+The process of converting the system specification into an executable system.
+
+Software design: design a software structure that realizes the specification
+
+Implementation: translate this structure into an executable program
+
+
+Software validation - checking that it does what the customer wants
+
+Verification and validation (V & V) is intended to show that a system conforms to its specification and meets the requirements of the system customer.
+
+Validation: are we building the right product (what the customer wants)?
+
+Verification: are we building the product right?
+
+V & V involves checking and review processes and system testing. System testing involves executing the system with test cases that are derived from the specification of the real data to be processed by the system.
+
+Testing is the most commonly used V & V activity and includes the following stages:
+
+Development or component testing: individual components are tested independently components may be functions or objects or coherent groupings of these entities.
+
+System testing: testing of the system as a whole, testing of emergent properties is particularly important.
+
+Acceptance testing: testing with customer data to check that the system meets the customer's needs.
+
+Software evolution - changing the system in response to changing customer needs.
+Software is inherently flexible and can change. As requirements change through changing business circumstances, the software that supports the business must also evolve and change. Although there has been a demarcation between development and evolution (maintenance) this is increasingly irrelevant as fewer and fewer systems are completely new.
+
 # Eliciting Requirements 
 ## 4.) How would you go about eliciting requirements for a software project?
 
