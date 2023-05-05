@@ -280,15 +280,34 @@ Benefits:
 
 -- Patents.
 
-
-
- 
-
-
-
-
-
 # Validate Requirements 
 ## 6.) How do you validate requirements?
+
+Validate: confirms that a requirement meets the intent of the stakeholder.
+
+To validate means to confirm that the requirements meet the operational and system level needs of a program. 
+
+Validating ensures: 
+1.) The set of requirements is correct, complete, and consistent. 
+
+2.) A model can be created that satisfies the requirements 
+
+3.) A real-world solution can be built and tested to prove that it satisifies the requirements.
+
+4.) Meets the stakeholder intent.
+
+Techniques to validate requirements:
+
+1.) Checks - While checking the requirements, we proofread the requirements documents to ensure that no elicitation notes are missed out. During these checks, we also check the traceability level between all the requirements.
+
+2.) Prototyping – This is a way of building a model or simulation of the system that is to be built by the developers. This is a very popular technique for requirements validation among stakeholders and users as it helps them to easily identify the problems, detect missing requirements and understand how technology can help them. We can just reach out to the users and stakeholders and get their feedback.
+
+3.) Test Design – During test designing, we follow a small procedure where the testing team build a few testing scenarios. Tests have to be derived from the requirements specification The aim of this process is to figure out the errors in the specification or the details that are missed out leading to difficulties in the definition of the test scenarios.
+
+4.) Requirements Review – During requirement review, a group of knowledgeable people analyze the requirements in a structured and detailed manner and identify potential problems. After that, they gather up to discuss the issues and figure out a way to address the issues. A checklist is prepared that the reviewers fill up to provide a formal output of the review. After that, a final approval sign-off is done. 
+
+
+
+
 # Critical Thinking 
 ## 7.) What is critical thinking? How do you think critically?
