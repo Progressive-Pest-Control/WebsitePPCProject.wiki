@@ -54,12 +54,19 @@ SDLC Phases:
 Requirement gathering and analysis:
 During this phase all the relevant information is collected from the customer to develop a product that they want. Any ambiguities must be resolved in this phase only. 
 The BA and PM meet with the customer to gather all the information about the project.
+
 1.) what the customer wants built
+
 2.) end-users
+
 3.) stakeholders
-4.) purpose of the product 
+
+4.) purpose of the product
+ 
 5.) scope
-6.) budget 
+
+6.) budget
+ 
 7.) constraints 
 
 After requirement gathering is done, we move to the analysis phase to check the feasibility of the development of a product. Not if but when ambiguity arises, we set up another call with the client to discuss further. EX: Money transactions...what kind? currency? CC? cash? 
@@ -91,7 +98,17 @@ Deployment:
 
 Once "all" of the bugs have been worked out by the developers and passed the testing phase, the software is deployed in the production environment. Generally, acceptance testing is done first. 
 
-Acceptance testing 
+Acceptance testing often times involves a prototype of the production environment where the testers and customers do testing. 
+
+Maintenance: 
+
+After the deployment of a product, maintenance of the product is needed. Issues come up, things need to be fixed/changed, or enhancements need to be incorporated. This is taken care of by the developers. 
+
+A requirement in software engineering is a feature of new software that someone wants, needs, or commands. 
+
+A condition or capability needed by a user to solve a problem or achieve an objective. 
+
+We can see that these various phases of the SDLC are the process that development teams, with the help of the client, take to develop each requirement of the client's and implement a successful working software. 
 
 # Fundamental Requirements Activities
 ## 3.) What are the (4-5) fundamental requirements activities and how are they performed? (In other words, what is done during the specification / requirements stage of the software development life cycle?) (Within your answer, define a requirement and identify requirements characteristics.)
