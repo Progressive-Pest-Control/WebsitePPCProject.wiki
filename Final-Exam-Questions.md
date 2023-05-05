@@ -233,6 +233,27 @@ Why wireframes are vital to planning?
 
 -- Developers get idea of functionality.
 
+Low Fidelity:
+
+Gets all the high level ideas on paper to collaborate with the project team. The goal is to generate a bunch of ideas that ultimately sets the groundwork for the next phase.
+
+-- Sketches
+
+-- Sticky notes
+
+-- Whiteboard
+
+Benefits:
+-- Less time to prepare a static prototype, more time to work on design.
+
+-- You can make design changes more easily during the test.
+
+-- Low-fidelity prototypes put less pressure on users.
+
+-- Designers feel less wedded to low-fidelity prototypes.
+
+-- Stakeholders recognize that the work isn’t finished yet.
+
 
 
  
