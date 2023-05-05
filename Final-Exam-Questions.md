@@ -170,6 +170,63 @@ Techniques:
 
 # Documents and Diagrams
 ## 5.) What are some documents and diagrams you would create or reference during the requirements engineering process? (include information about order of creation / reference, target audience, structure, key contents, and benefits)
+
+Use Case Diagram: 
+
+A use case diagram can summarize the details of your system's users, known as actors, and their interactions with the system.
+
+They use specialized symbols and connectors.
+
+They help the team discuss and represent scenarios in which your system or application interacts with people, organizations, or external systems. 
+
+Goals that your system or application helps those entities achieve. 
+
+The scope of your system.
+
+Use case diagrams don't go into a lot of detail.
+
+Use case diagrams depict a high-level overview of the relationship between use cases, actors, and systems. 
+
+UML is the modeling markup that you can use to build your diagrams.
+
+Use cases are represented with:  
+
+a labeled oval shape 
+
+Stick figures represent actors in the process 
+
+the actor's participation in the system is modeled with a line 
+
+dotted = associated, solid line = participation 
+
+UML use case diagrams are ideal for: 
+
+Representing the goals of system-user interactions 
+
+Defining and organizing functional requirements in a system 
+
+Specifying the context and requirements of a system 
+
+Modeling the basic flow of events in a use case 
+
+User stories: 
+
+These define a specific product function or how one can create a new value for the client and should be completed within a single sprint. 
+
+Can be thought of product features from the user's perspective. Forcing us to focus on how the product will be used over what systems make it up. 
+
+As a [type of user], I want to [perform some task] so that I can [achieve some goal].
+
+Wireframe:
+
+
+
+ 
+
+
+
+
+
 # Validate Requirements 
 ## 6.) How do you validate requirements?
 # Critical Thinking 
