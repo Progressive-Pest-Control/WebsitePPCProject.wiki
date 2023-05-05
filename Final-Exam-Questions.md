@@ -114,6 +114,27 @@ We can see that these various phases of the SDLC are the process that developmen
 ## 3.) What are the (4-5) fundamental requirements activities and how are they performed? (In other words, what is done during the specification / requirements stage of the software development life cycle?) (Within your answer, define a requirement and identify requirements characteristics.)
 # Eliciting Requirements 
 ## 4.) How would you go about eliciting requirements for a software project? 
+
+Requirements elicitation is the process of gathering and defining requirements for a software system. The goal of requirements elicitation is to ensure that the software development process is based on a clear and comprehensive understanding of the customer's needs and requirements. That is a tricky part of the process. 
+
+Identification, collection, analysis, and refinement. 
+
+Performed at the beginning of the project. 
+
+Stakeholders, business owners, end-users, and technical experts. 
+
+Goal: clear, concise, and well-defined requirements. 
+
+Communication intensive
+
+How to do elicitation methods?:
+
+1.) Interviews
+2.) Brainstorming sessions
+3.) Facilitated application specification technique
+4.) Quality Function Deployment 
+5.) Use case approach
+
 # Documents and Diagrams
 ## 5.) What are some documents and diagrams you would create or reference during the requirements engineering process? (include information about order of creation / reference, target audience, structure, key contents, and benefits)
 # Validate Requirements 
