@@ -148,7 +148,25 @@ How to do elicitation methods?:
 4.) Quality Function Deployment 
 5.) Use case approach
 
+Techniques: 
 
+--> Brainstorming - facilitate and fruitful brainstorming sessions. 
+
+--> Document Analysis - review existing documentation at hand, with the intent of identifying requirements for changes or improvements. 
+
+--> Focus Group - relevant stakeholders provide feedback to refine processes, ideas, or solutions that emerged as an outcome of earlier elicitation activities. Feedback is recorded. 
+
+--> Interface Analysis - deconstructing how external and internal systems interact with each other and with end-users. Helps identify potential requirements, uncover limitations, and determine interoperability issues between hardware and systems. 
+
+--> Interviews - extract critical data during interviews. Group / one on one interviews either formal or informal meetings to elicit project requirements. Questions are very important through the interview process. 
+
+--> Observation - job shadowing, fantastic elicitation technique that helps bring out requirements based on observations. The observation process is related to flows and work environments of stakeholders. 
+
+--> Prototyping - prototyping enables business owners and end-users to visualize realistic models of applications before they are finally developed. Early feedback. 
+
+--> Workshops - For multi-stakeholder, complex projects. Get all parties on the same page. 
+
+--> Survey - conduct survey for the elicitation of requirements. Everyone is given a questionnaire to fill out. Inexpensive elicitation technique.
 
 # Documents and Diagrams
 ## 5.) What are some documents and diagrams you would create or reference during the requirements engineering process? (include information about order of creation / reference, target audience, structure, key contents, and benefits)
