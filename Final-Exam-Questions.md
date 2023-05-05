@@ -311,3 +311,21 @@ Techniques to validate requirements:
 
 # Critical Thinking 
 ## 7.) What is critical thinking? How do you think critically?
+
+The analysis and evaluation of an issue in order to form a judgement.
+
+Critical thinking can be defined as the systemic evaluation or formulation of beliefs, statements, by rational standards. 
+
+A set of information and beliefs, generating and processing skills, and the habit of using those skills to guide behavior. 
+
+How?: 
+
+Ask questions
+
+Gather information...relevant
+
+Think through solutions and conclusions
+
+Consider alternative solutions and conclusions
+
+Communicate effectively
