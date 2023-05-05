@@ -254,6 +254,32 @@ Benefits:
 
 -- Stakeholders recognize that the work isn’t finished yet.
 
+Medium Fidelity:
+
+At this stage of the process, you've already generated a wide range of ideas and began the reduction phase. This means the removal of any ideas that didn't work, and refining the best ones on your list.
+
+-- Wireframe
+
+-- Storyboard
+High Fidelity:
+
+Most of the necessary design assets and components have been developed and integrated by the time you're building a prototype. Collect as much usability data as possible. Evaluate what works and what needs change. Prototypes should include the details and aesthetics of your visual and UX designs, and have been tested many times. The level is very close to the final product.
+
+-- Concept designs
+
+-- Prototype
+
+Benefits:
+-- With high-fidelity interactivity and/or visuals, you can test workflow, specific UI components (e.g. mega menus, accordions), graphical elements.
+
+-- High-fidelity prototypes often look like ‘live’ software to users.
+
+-- High-fidelity interactivity frees the designer to focus on observing the test instead of thinking about what should come next.
+
+-- Interactive-prototype testing is less likely to be affected by human error.
+
+-- Patents.
+
 
 
  
