@@ -38,6 +38,61 @@ Advantages of Agile Model:
 
 # SDLC
 ## 2.) What are the (4-6) fundamental activities of software development (also stages of the Software Development Life Cycle) and how does each relate to requirements?
+
+SDLC is a framework that defines the steps involved in the development of software at each phase. It covers the detailed plan for building, deploying, and maintaining the software. 
+
+SDLC stages cover the complete life cycle of a software from inception to retirement of the product. 
+
+SDLC Phases: 
+1.) Requirement gathering and analysis 
+2.) Design 
+3.) Implementation or coding
+4.) Testing 
+5.) Deployment 
+6.) Maintenance
+
+Requirement gathering and analysis:
+During this phase all the relevant information is collected from the customer to develop a product that they want. Any ambiguities must be resolved in this phase only. 
+The BA and PM meet with the customer to gather all the information about the project.
+1.) what the customer wants built
+2.) end-users
+3.) stakeholders
+4.) purpose of the product 
+5.) scope
+6.) budget 
+7.) constraints 
+
+After requirement gathering is done, we move to the analysis phase to check the feasibility of the development of a product. Not if but when ambiguity arises, we set up another call with the client to discuss further. EX: Money transactions...what kind? currency? CC? cash? 
+
+Design: 
+the requirements gathered in the SRS document are used as input.
+
+Software developers define the technical details of the product. 
+
+Ex: 
+UI's, databases, sketches, system interfaces, prototypes.
+
+Transform all the requirements into detailed specifications. 
+
+Implementation or coding: 
+
+Starts once the developer gets the design document.
+
+The design is translated into source code. 
+
+All the components of the software are implemented in this phase. 
+
+Testing: 
+Testing starts once the coding is complete and the modules are released for testing. In this phase, the developed software is tested thoroughly and any defects found are assigned to developers to get them fixed. 
+
+Retesting, regression testing is done until the point at which the software meet the clients expectations. Unit testing, regression testing, there are many of types of testing. 
+
+Deployment: 
+
+Once "all" of the bugs have been worked out by the developers and passed the testing phase, the software is deployed in the production environment. Generally, acceptance testing is done first. 
+
+Acceptance testing 
+
 # Fundamental Requirements Activities
 ## 3.) What are the (4-5) fundamental requirements activities and how are they performed? (In other words, what is done during the specification / requirements stage of the software development life cycle?) (Within your answer, define a requirement and identify requirements characteristics.)
 # Eliciting Requirements 
