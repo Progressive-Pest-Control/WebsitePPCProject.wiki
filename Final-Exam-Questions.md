@@ -219,6 +219,20 @@ As a [type of user], I want to [perform some task] so that I can [achieve some g
 
 Wireframe:
 
+Wireframes or prototypes are a method to design and share information about an aspect of a project at a scoped level. There is a rang of fidelity or the level of details and functionality built into the artifact. A wireframe is commonly used to lay out content and functionality on a page which takes into account the user needs and user journeys.
+
+Why wireframes are vital to planning?
+
+-- Get clients, designers, and developers all on the same page.
+
+-- First "look" at a page.
+
+-- Gives a visual idea of layout / navigation.
+
+-- Design elements are placed within wireframe.
+
+-- Developers get idea of functionality.
+
 
 
  
